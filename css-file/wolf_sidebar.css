@@ -1,0 +1,123 @@
+.wolfmini-menu {
+    position: fixed;
+    top: 10px;
+    left: -250px;
+    z-index: 1000;
+    text-align: center;
+    transition: left 0.4s ease-out;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('../PICTURES/MIKU.png') no-repeat center center;
+    background-size: cover;
+    height: 400px;
+    width: 200px;
+    padding: 10px;
+    margin: 0;
+    border: 3px solid transparent;
+    border-image: linear-gradient(to bottom, #10537a, #000000) 1;
+    box-sizing: border-box;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    color: #CCCCCC;
+}
+
+.wolfmini-menu.is-visible {
+    left: 10px;
+}
+
+.wolfmini-menu::-webkit-scrollbar-track {
+    background-color: #333333;
+    border-radius: 10px;
+}
+
+.wolfmini-menu::-webkit-scrollbar {
+    width: 12px;
+}
+
+.wolfmini-menu::-webkit-scrollbar-thumb {
+    background-color: #555555;
+    border-radius: 10px;
+    border: 3px solid #000000;
+}
+
+.wolfmini-menu .menu-logo {
+    width: 80px;
+    display: block;
+    margin: 10px auto;
+}
+
+.wolfmini-menu h1 {
+    text-align: center;
+    padding: 5px;
+    font-size: 1.2em;
+    margin-top: 0;
+    background: linear-gradient(to bottom, #1c9caa, #000000);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    border: 2px solid transparent;
+    border-image: linear-gradient(to bottom, #2182a5, #000000) 1;
+}
+
+.wolfmini-menu form {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 0 5px;
+    box-sizing: border-box;
+}
+
+.wolfmini-menu fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.wolfmini-menu label {
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+    text-align: left;
+    color: #CCCCCC;
+}
+
+.wolfmini-menu input[type="text"] {
+    width: 95%;
+    padding: 3px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    background-color: #333;
+    color: #FFFFFF;
+    border: 1px solid transparent;
+    border-image: linear-gradient(to bottom, #FF1493, #000000) 1;
+}
+
+.wolfmini-menu input[type="password"] {
+    width: 95%;
+    padding: 3px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    background-color: #111;
+    color: #FFFFFF;
+    border: 1px solid transparent;
+    border-image: linear-gradient(to bottom, #FF1493, #000000) 1;
+}
+
+.wolfmini-menu button {
+    width: 100%;
+    padding: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-image: linear-gradient(to bottom, #FF1493, #000000) 1;
+}
+
+.wolfmini-menu form:first-child button {
+    background-color: #ff0000;
+    color: white;
+}
+
+.wolfmini-menu form:last-child button {
+    background-color: #555;
+    color: white;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOLF PROGRAM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Playwrite+AU+TAS:wght@100..400&family=Playwrite+DE+SAS:wght@100..400&display=swap" rel="stylesheet">
+
+    
+    
+    <link rel="stylesheet" href="css-file/wolf_stylemain.css">
+    <link rel="stylesheet" href="css-file/wolf_sidebar.css">
+
+    
+    
+    
+</head>
+
+<body>
+    <audio id="bg-music" src="MUSIC/WORLD IS MINE.mp3" loop></audio>
+    
+    <div id="music-modal" class="wolf-modal-overlay">
+        <div class="wolf-modal-content">
+            <h2>WARNING!! NEED TO CHOOSE</h2>
+            <p>ENABLE BACKGROUND MUSIC?</p>
+            <div class="wolf-modal-actions">
+                <button type="button" id="music-yes" class="wolf-btn wolf-btn-yes">YES</button>
+                <button type="button" id="music-no" class="wolf-btn wolf-btn-no">NO THANKS, IM GOOD</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="image-modal" class="wolf-modal-overlay image-modal-hidden">
+        <div class="wolf-modal-content image-modal-content">
+            <span class="close-btn" id="image-modal-close">&times;</span> 
+            
+            <img id="modal-image" src="" alt="Enlarged Program Image" class="modal-image-display">
+            <p id="modal-description" class="modal-description-text"></p>
+        </div>
+    </div>
+    
+    <aside class="wolfmini-menu">
+        <h1>WOLF PROGRAM</h1>
+        <p>BETA 1.16 PATCH 0.3:</p>        
+        <img src="gif/miku-dancing.gif" alt="Mini Wolf Logo" class="menu-logo">
+        
+        
+        <iframe src="seperated-html/wolf_roll_credits.html" 
+                id="roll-credits-iframe" 
+                title="Roll Credits" 
+                frameborder="0" 
+                style="width: 100%; height: 150px; background: #000; border: 1px solid #333;">
+        </iframe>
+    </aside>
+
+    <div class="hero-section">
+        <video class="hero-video" autoplay loop muted playsinline>
+            <source src="video/SAYONARA.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h1>WOLF PROGRAM</h1> 
+        <p>BETA 1.16 PATCH 0.3</p>
+        <p class="scroll-prompt">Scroll Down to Enter the Program</p>
+    </div>
+    
+    <div class="main-content">
+        <h1>WELCOME TO THE WOLF PROGRAM</h1>
+
+        <figure class="clickable-image" 
+            data-description="WOLF'SBANE CICADA'S PROJECT: SYS 2019-PRESENT"
+            data-image-src="wolf_background_first.jpg">
+            <img src="wolf_background_first.jpg" alt="Wolfsbane Program Logo">
+        </figure>
+
+        <hr>
+
+        <p>THIS IS THE DEMO VERSION OF THE WEBSITE. HOPE IT HELPS TO CLARIFY ANYTHING.</p>
+        
+        <div class="table-container">
+            <iframe src="seperated-html/wolf_menu_table.html" class="schedule-iframe" title="Wolf Program Schedule" frameborder="0"></iframe>
+        </div>
+
+        <iframe src="seperated-html/wolf_menu_bottom.html" class="scroll-iframe" id="scroll-iframe-id" title="Scrollable Program Features" frameborder="0"></iframe>
+
+        
+        <hr>
+        <br><br>
+        <h2>PROGRAM EXPANSION!</h2>
+        <p1>
+            PLANNED FOR EXPANSION IS IN WORKS SINCE OCTOBER 21, STAY TUNED!
+        </p1>
+
+        <figure class="clickable-image"
+            data-description="THIS PATCH WAS SPONSORED BY WOLF'SBANE 2025-2028"
+            data-image-src="wolfsbane_logo.png">
+            <img src="wolfsbane_logo.png" alt="Program Expansion Placeholder" style="width: 500px; border: 2px solid #ff0000;">
+        </figure>
+        
+        <p1>
+            **IMPORTANT NOTICE**
+        </p1>
+        <p1>
+            LINKS AND REFFERALS TO THE ORIGINAL OWNERS:<br>
+           https://www.youtube.com/watch?v=EWpxfNOM8-g <br>
+           https://tenor.com/view/miku-hatsune-miku-sticker-cute-chibi-gif-11613473426884676578<br>
+           https://www.youtube.com/watch?v=ElmQZAGVgfU<br>
+
+
+        </p1>
+        <p>
+            60 % OF THE PICTURE AND VIDEO WAS NOT OWNED, OR LISENCE TO ME OR ANY OF MY GROUP, THIS IS FOR REPLACEMENT OF OTHER THING TO OCCUPY THE DEMO, IM STILL ABIDDING COPYRIGHT LAWS BY PROVIDING HERE THE REAL LINK OF THE ITEMS AND VIDEOS
+            <br>EXPECT FURTHER UPDATES IN PATCH 0.4!
+
+        </p1>
+        <br><br><br><br><br><br> 
+        <p3>*** END OF DEMO CONTENT ***</p3>
+        <br><br><br><br> 
+    </div>
+    
+    <script src="seperated-html_javascript/wolf_inside_menu.js"></script>
+    <script src="seperated-html_javascript/wolf_roll_credits.js"></script>
+    <script src="seperated-html_javascript/wolf_music_modal.js"></script>
+    <script src="seperated-html_javascript/wolf_image_modal.js"></script> 
+</body>
+</html>

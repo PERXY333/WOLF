@@ -1,0 +1,95 @@
+table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 10px auto 0 auto;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    table-layout: fixed;
+}
+
+th {
+    border: 1px solid rgb(121, 197, 255);
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: default;
+    background-color: #4adbff;
+    color: #000000;
+}
+
+tbody th {
+    border: 1px solid rgb(255, 0, 183);
+    padding: 3px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: default;
+    background-color: #ffffff;
+    font-size: 0.9em;
+    color: #000000;
+}
+
+td {
+    border: 1px solid #ff07b1;
+    padding: 25px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    position: relative;
+    word-wrap: break-word;
+    overflow: auto;
+    font-family: "Playwrite DE SAS", cursive;
+    color: #000000;
+}
+
+td:nth-child(1) {
+    background-color: #f22b2b;
+}
+
+td:hover {
+    background-color: transparent;
+    background-image: none;
+}
+
+td::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease, border-radius 0.3s ease;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: radial-gradient(circle, #374378, #73e5f7 80%);
+    background-color: transparent;
+    border-radius: 0;
+}
+
+td:hover::before {
+    opacity: 1;
+    border-radius: 20px;
+}
+
+td::after {
+    content: attr(data-caption);
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    right: 5px;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    white-space: normal;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.1s;
+    z-index: 2;
+}
+
+td:hover::after {
+    opacity: 1;
+}
